@@ -17,7 +17,7 @@ class Module extends \yii\base\Module
 
     public array $urlRules = [
         'GET vacancies/<id:\d+>' => 'vacancy/view',
-        'GET,POST vacancies' => 'vacancy/announcements',
+        'GET vacancies' => 'vacancy/announcements',
         'POST vacancies/create' => 'vacancy/create',
     ];
 

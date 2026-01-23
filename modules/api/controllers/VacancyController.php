@@ -31,17 +31,12 @@ class VacancyController extends ApiController
         ];
     }
 
-    /**
-     * @throws InvalidConfigException
-     */
     public function actionAnnouncements(
         VacancyRepository $vacancy,
         Request $request,
         Response $response
     ): array
     {
-        $request->setQueryParams($request->getBodyParams());
-
         $dataProvider = $vacancy->getDataProviderDefault();
 
         $total = $dataProvider->getTotalCount();
